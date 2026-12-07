@@ -6,7 +6,7 @@ User-agent: Yeti
 Disallow: *
 Allow: /
 Allow: /main
-Allow: /concept
+Allow: /profile
 Allow: /making
 Allow: /project
 

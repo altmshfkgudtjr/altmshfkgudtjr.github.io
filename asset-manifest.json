@@ -1,13 +1,14 @@
 {
   "files": {
-    "main.js": "/static/js/main.5d9c8a92.js",
+    "main.css": "/static/css/main.2abd9d48.css",
+    "main.js": "/static/js/main.c3c2afc2.js",
+    "static/media/pearl.png": "/static/media/pearl.44288ca1dd7640dfa36a.png",
     "index.html": "/index.html",
     "static/media/hexaB.svg": "/static/media/hexaB.50827ff94a4017a330b68d3816f3bc9e.svg",
     "static/media/hexaW.svg": "/static/media/hexaW.3d1c96cd73c92ae46a81cd65e4b09207.svg",
     "static/media/hexaF.svg": "/static/media/hexaF.582b7672864631d89d5508a4f464c715.svg",
     "static/media/hexaE.svg": "/static/media/hexaE.f67295c26304d44049f5d16ef5c3f338.svg",
     "static/media/firecracker.svg": "/static/media/firecracker.22b83a99c15e064f87243d2bbb172ee5.svg",
-    "static/media/bigHexagonal.svg": "/static/media/bigHexagonal.387d48a69a45d93a695fffe91d342022.svg",
     "static/media/hexagonal.svg": "/static/media/hexagonal.5f7aff2ed3a6b795e4183d8a7cf09df1.svg",
     "static/media/print.svg": "/static/media/print.8d6288147070af983f37b0e29393b7a3.svg",
     "static/media/close.svg": "/static/media/close.17785974befe7cba4bae23b70be74a2e.svg",
@@ -16,6 +17,7 @@
     "static/media/clip.svg": "/static/media/clip.3cf66923d761fd6d70dc415ce82af76c.svg"
   },
   "entrypoints": [
-    "static/js/main.5d9c8a92.js"
+    "static/css/main.2abd9d48.css",
+    "static/js/main.c3c2afc2.js"
   ]
 }
